@@ -1,0 +1,9 @@
+# ===== 内部数据（不同步到仓库，谨防泄密）=====
+问题单号/*.xlsx
+workdata/
+*.xlsx
+
+# ===== Python =====
+__pycache__/
+*.pyc
+*.pyo
